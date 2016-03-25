@@ -1,0 +1,1 @@
+Info page configuration can be done programmatically by editing settings on startup.
